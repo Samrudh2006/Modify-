@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+# Host
+Host: https://movaai.in
+
+# Sitemaps
+Sitemap: https://movaai.in/sitemap.xml
+
+
+
+
+
